@@ -43,44 +43,32 @@ mlba-website/
 ├── CNAME                  ← Custom domain for GitHub Pages (do not remove)
 ├── css/
 │   ├── style.css          ← Design system + all page styles
-│   ├── seasonal-promo.css ← Temporary seasonal promotions (see "Seasonal promotions")
-│   └── seasonal-holiday.css ← Temporary Christmas decoration (body.season-holiday)
+│   └── seasonal-promo.css ← Winter 2026–27 player program section on pathways.html (see "Seasonal content")
 ├── js/
 │   ├── components.js      ← Shared header / nav / footer (single source of truth)
 │   └── main.js            ← Active nav, mobile menu, contact-form mailto handoff
 ├── files/
 │   ├── 2026-fall-league/ ← Published league schedule PDFs
-│   └── swishmas/         ← Swishmas flyer PDF (temporary)
+│   └── swishmas/         ← Swishmas 2026 flyer PDF (kept; not linked from any page)
 └── images/
     └── mlba-logo.png      ← MLBA logo (also used as favicon)
 ```
 
-## Seasonal promotions (temporary — Winter 2026–27)
+## Seasonal content (Winter 2026–27)
 
-Swishmas at The Lake, MLBA Winter player registration and the January–February Winter League.
-The permanent design and the standard page content are unchanged; seasonal material is added in marked blocks.
+The Christmas styling and the Swishmas 2026 promotions were removed after the tournament; the pages use the
+standard MLBA design. To see the removed blocks, look at commit `a71273e` (or `68b7087`, which added them).
 
 | Piece | Where | Purpose |
 |---|---|---|
-| Seasonal block 1 | `index.html`, `SEASONAL BLOCK 1 of 2` (above the hero) | Three-option registration chooser. Each option card is marked and removable on its own. |
-| Seasonal block 2 | `index.html`, `SEASONAL BLOCK 2 of 2` (right after the hero) | Swishmas flyer, details, Saturday-only option. |
-| Winter programs | `pathways.html`, `SEASONAL: WINTER 2026–27 PLAYER REGISTRATION` (id `winter-2026-27`) | Four-offering comparison; returning players → AthletePilot Dashboard. |
-| Swishmas (Leagues) | `leagues-tournaments.html`, `SEASONAL: Swishmas` block + lines marked `SEASONAL:` | Flyer section; replaces the "MLBA-Operated Tournament / TBD" card. |
-| `css/seasonal-promo.css` | linked from the three pages | Promotion layout only; every selector starts with `.sp-`. |
-| `css/seasonal-holiday.css` | `index.html` only; active with `<body class="season-holiday">` | Christmas decoration only (lights, ornaments, stripes). Static; no content. |
-| `images/seasonal/`, `files/swishmas/` | approved flyer PNG/PDF (unmodified) + WebP sizes | WebP sizes verified to keep the QR readable. |
+| Winter League band | `index.html`, section `winter-league` above the hero (`.league-band` in `css/style.css`) | Outside-team registration, in standard brand styling. |
+| Winter programs | `pathways.html`, `SEASONAL: WINTER 2026–27 PLAYER REGISTRATION` (id `winter-2026-27`) | Four-program comparison, marked registration closed. Styles: `css/seasonal-promo.css` (`.sp-` only). |
+| Swishmas 2026 flyer | `images/seasonal/`, `files/swishmas/` | Kept as files (PNG, WebP, PDF); no page links to them. |
 
-**Remove only the Christmas styling** (keep January–February promotions): delete `class="season-holiday"` from
-`<body>` in `index.html` and the `seasonal-holiday.css` `<link>`; then delete `css/seasonal-holiday.css`.
-
-**Retire one promotion:** delete its marked block or option card. On `leagues-tournaments.html`, restore the
-tournament placeholder card and wording from the pre-seasonal commit.
-
-**Registration status (not seasonal):** lines marked `STATUS` in `pathways.html` and `academy.html` mark Fall 2026 player registration as closed. Lines marked `STATUS` in `team-registration.html` and `leagues-tournaments.html` mark Winter 2027 outside-team registration as open (closes December 28, 2026); the homepage Winter League option card says the same. Update all of them when Winter outside-team registration closes. Keep them when removing seasonal blocks; a whole-file `git checkout 20309b6` would bring back the closed Fall buttons.
-
-**Restore the standard pages exactly:** `git checkout 20309b6 -- index.html pathways.html leagues-tournaments.html`
-(the commit before the seasonal work). When no page uses `.sp-` markup, delete `css/seasonal-promo.css`,
-`images/seasonal/` and `files/swishmas/`.
+**Registration status:** lines marked `STATUS` in `pathways.html` and `academy.html` mark Fall 2026 and Winter 2026–27 player
+registration as closed. Winter 2027 outside-team registration is **reopened, with no published deadline**. It is stated on
+`team-registration.html`, `leagues-tournaments.html`, the homepage Winter League band and "What's Ahead" card, and the
+Team Registration card on `columbia-basin-aau.html`. Update all of them when it closes.
 
 ## Integrations
 
@@ -101,7 +89,7 @@ tournament placeholder card and wording from the pre-seasonal commit.
   Zoho resizes the iframe to fit the form so the page scrolls normally. The form collects
   registration details only: **no payment is taken**, MLBA reviews each submission, and approved
   teams receive a separate payment request. The form is **only for teams outside Moses Lake**
-  (currently Winter 2027 League only, January 9 – February 20, 2027, Saturdays; deadline December 28, 2026;
+  (currently Winter 2027 League only, January 9 – February 20, 2027, Saturdays; registration reopened, no published deadline;
   the Zoho form lists Winter 2027 as its only season); Moses Lake families register each player individually
   through an MLBA player offering (`pathways.html`). The "Start Outside Team Registration" button on
   `leagues-tournaments.html` links here. Roster corrections go to
