@@ -62,10 +62,10 @@ standard MLBA design. To see the removed blocks, look at commit `a71273e` (or `6
 | Piece | Where | Purpose |
 |---|---|---|
 | Winter League band | `index.html`, section `winter-league` above the hero (`.league-band` in `css/style.css`) | Outside-team registration, in standard brand styling. |
-| Winter programs | `pathways.html`, `SEASONAL: WINTER 2026–27 PLAYER REGISTRATION` (id `winter-2026-27`) | Four-offering comparison for players. Styles: `css/seasonal-promo.css` (`.sp-` only). |
+| Winter programs | `pathways.html`, `SEASONAL: WINTER 2026–27 PLAYER REGISTRATION` (id `winter-2026-27`) | Four-program comparison, marked registration closed. Styles: `css/seasonal-promo.css` (`.sp-` only). |
 | Swishmas 2026 flyer | `images/seasonal/`, `files/swishmas/` | Kept as files (PNG, WebP, PDF); no page links to them. |
 
-**Registration status:** lines marked `STATUS` in `pathways.html` and `academy.html` mark Fall 2026 player
+**Registration status:** lines marked `STATUS` in `pathways.html` and `academy.html` mark Fall 2026 and Winter 2026–27 player
 registration as closed. Winter 2027 outside-team registration is **reopened, with no published deadline**. It is stated on
 `team-registration.html`, `leagues-tournaments.html`, the homepage Winter League band and "What's Ahead" card, and the
 Team Registration card on `columbia-basin-aau.html`. Update all of them when it closes.

@@ -10,31 +10,19 @@
 .sp-inline-link { overflow-wrap: anywhere; color: var(--teal); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
 
 /* ── Winter program comparison (pathways.html) ── */
-.sp-keydates { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 10px; font-size: 0.97rem; }
-.sp-keydates b { color: var(--navy); }
-.sp-returning {
-  display: grid; grid-template-columns: 1fr; gap: 12px; align-items: center;
-  background: var(--navy); color: var(--white); border-radius: var(--radius); padding: 18px 20px;
-  border-left: 6px solid var(--green);
-}
-.sp-returning h3 { font-family: var(--font-head); text-transform: uppercase; font-size: 1.2rem; font-weight: 800; }
-.sp-returning p { color: var(--text-inv); margin-top: 4px; font-size: 0.95rem; }
-.sp-returning a.sp-inline-link { color: var(--gold); }
 .sp-offers { list-style: none; display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 18px; }
 .sp-offer { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 20px; display: flex; flex-direction: column; }
 .sp-offer h4 { font-family: var(--font-head); text-transform: uppercase; color: var(--navy); font-size: 1.15rem; line-height: 1.15; }
 .sp-offer .sp-price { font-family: var(--font-head); font-weight: 800; font-size: 1.6rem; color: var(--navy); margin-top: 6px; }
 .sp-offer .sp-who { font-weight: 600; color: var(--teal); font-size: 0.93rem; margin-top: 2px; }
 .sp-offer p { color: var(--gray); font-size: 0.93rem; margin: 8px 0 16px; }
-.sp-offer .btn { margin-top: auto; }
-
-/* Seasonal blocks only: a deeper brand green so white button text meets WCAG AA (4.5:1). The site-wide .btn-primary is unchanged. */
-.sp-section .btn-primary { background: #237a27; }
-.sp-section .btn-primary:hover { background: #1d6b21; }
+.sp-closed {
+  margin-top: auto; padding: 10px 14px; border-radius: var(--radius-sm); background: var(--gray-lt); color: var(--gray);
+  font-family: var(--font-head); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; text-align: center;
+}
 
 @media (min-width: 620px) {
   .sp-offers { grid-template-columns: 1fr 1fr; }
-  .sp-returning { grid-template-columns: 1fr auto; padding: 22px 26px; }
 }
 @media (min-width: 1100px) {
   .sp-offers { grid-template-columns: repeat(4, 1fr); }
