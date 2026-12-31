@@ -961,3 +961,26 @@ footer {
   .rib-steps { grid-template-columns: repeat(3, 1fr); }
   .rib-embed iframe { height: 1270px !important; }
 }
+
+/* ============================================================
+   Winter League registration band (homepage, above the hero)
+   ============================================================ */
+.league-band { background: var(--surface); border-bottom: 4px solid var(--gold); }
+.league-band .league-band-inner {
+  display: grid; grid-template-columns: 1fr; gap: 16px; align-items: center;
+  padding-top: 22px; padding-bottom: 24px;
+}
+.league-band-status {
+  display: inline-block; padding: 3px 12px; border-radius: 999px; background: var(--navy); color: var(--white);
+  font-family: var(--font-head); font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em;
+}
+.league-band h2 {
+  margin-top: 8px; font-family: var(--font-head); font-size: clamp(1.5rem, 4.4vw, 2.1rem); font-weight: 900;
+  line-height: 1.08; text-transform: uppercase; color: var(--navy);
+}
+.league-band h2 span { color: var(--teal); }
+.league-band p { margin-top: 6px; font-weight: 600; }
+.league-band p.league-band-note { color: var(--gray); font-size: 0.9rem; font-weight: 400; }
+@media (min-width: 900px) {
+  .league-band .league-band-inner { grid-template-columns: 1fr auto; gap: 40px; }
+}
